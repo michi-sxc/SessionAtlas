@@ -1,0 +1,19 @@
+# Build output
+build/
+out/
+.vs/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.vcxproj*
+*.sln
+*.user
+
+# Installer builds (large binaries, kept out of git)
+installer/
+*.exe
